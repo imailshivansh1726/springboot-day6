@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>School Portal</title>
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            font-family:Arial, sans-serif;
+        }
+
+        /* Header */
+
+        .header{
+            border:1px solid black;
+            display:flex;
+            justify-content:space-between;
+            align-items:center;
+            padding:15px 25px;
+        }
+
+        .header-left{
+            width:80px;
+        }
+
+        .header-center{
+            flex:1;
+            text-align:center;
+        }
+
+        .header-center a{
+            text-decoration:none;
+            color:black;
+            margin:0 15px;
+        }
+
+        .header-right img{
+            width:70px;
+            height:70px;
+        }
+
+        /* Main Section */
+
+        .container{
+            display:flex;
+            min-height:500px;
+        }
+
+        .left{
+            width:20%;
+            border:1px solid black;
+            padding:20px;
+        }
+
+        .content{
+            width:60%;
+            border:1px solid black;
+            padding:20px;
+        }
+
+        .right{
+            width:20%;
+            border:1px solid black;
+            padding:20px;
+            text-align:center;
+        }
+
+        .right img{
+            width:180px;
+            height:180px;
+        }
+
+        /* Footer */
+
+        .footer{
+            border-top:1px solid black;
+            text-align:center;
+            padding:20px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <!-- Empty div keeps title perfectly centered -->
+        <div class="header-left"></div>
+
+        <div class="header-center">
+
+            <h2>School Portal</h2>
+            <br>
+
+            <a href="/">Home</a>
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/college">College</a>
+
+        </div>
+
+        <div class="header-right">
+
+            <img src="/images/images.webp" alt="Logo">
+
+        </div>
+
+    </div>
+
+    <!-- Middle Section -->
+
+    <div class="container">
+
+        <!-- Left Menu -->
+
+        <div class="left">
+
+            <h3>Menu</h3>
+            <br>
+
+            <ul>
+                <li><a href="/">A</a></li>
+                <li><a href="/about">B</a></li>
+                <li><a href="/contact">C</a></li>
+            </ul>
+
+        </div>
+
+        <!-- Content -->
+
+        <div class="content">
+
+            <h2 th:text="${title}"></h2>
+
+            <br>
+
+            <p th:text="${message}"></p>
+
+            <br>
+
+            <p th:text="${name}"></p>
+            <p th:text="${college}"></p>
+            <p th:text="${course}"></p>
+            <p th:text="${semester}"></p>
+
+        </div>
+
+        <!-- Right Image Box -->
+
+        <div class="right">
+
+            <h3>Image</h3>
+
+            <br>
+
+            <img src="/images/images.webp" alt="Image">
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+	<!-- Footer -->
+	<!-- Footer -->
+	<div class="footer">
+
+	    <h3>Contact Us</h3>
+
+	    <br>
+
+	    <a href="https://www.facebook.com" target="_blank">
+	        <img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"
+	             alt="Facebook" width="40" height="40">
+	    </a>
+
+	    <a href="https://www.instagram.com" target="_blank">
+	        <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"
+	             alt="Instagram" width="40" height="40">
+	    </a>
+
+	    <a href="https://www.linkedin.com" target="_blank">
+	        <img src="https://cdn-icons-png.flaticon.com/512/3536/3536505.png"
+	             alt="LinkedIn" width="40" height="40">
+	    </a>
+
+	</div>
+
+</body>
+</html>
